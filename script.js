@@ -1,1 +1,1 @@
-alert("Hello Piyush! JavaScript is working.");
+alert("Hello Piyush! JavaScript is working");
